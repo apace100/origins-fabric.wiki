@@ -1,11 +1,11 @@
-These are the origins which are available in the mod by default:
+These are the origins (and their IDs) which are available in the mod by default:
 
-* Human
-* Avian
-* Arachnid
-* Elytrian
-* Feline
-* Enderian
-* Merling
-* Blazeborn
-* Phantom
+* Human: `origins:human` (defined in code)
+* Avian: `origins:avian`
+* Arachnid: `origins:arachnid`
+* Elytrian: `origins:elytrian`
+* Feline: `origins:feline`
+* Enderian: `origins:enderian`
+* Merling: `origins:merling`
+* Blazeborn: `origins:blazeborn`
+* Phantom: `origins:phantom`
