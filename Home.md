@@ -8,3 +8,4 @@ Origins is a Minecraft mod developed for Fabric. It allows players to choose an 
 * [[List of origins]]
 * [[How to add, change or remove origins via data packs|Defining an origin in JSON]]
 * [[List of powers]]
+* [[Example data packs|https://mega.nz/file/wAgRALQB#Su6ydFUhuESaYFGvTqZLWbjZJ81TtGbdxajvt7VKRqg]]
