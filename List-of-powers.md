@@ -11,6 +11,7 @@ These are the powers (and their IDs) currently implemented:
 * **Claustrophobia**: `origins:claustrophobia`
 * **Climbing**: `origins:climbing`
 * **Winged**: `origins:elytra`
+* _Hidden_: `origins:ender_particles`
 * **Slender Body**: `origins:extra_reach`
 * **Acrobatics**: `origins:fall_immunity`
 * **Fire Immunity**: `origins:fire_immunity`
@@ -25,15 +26,21 @@ These are the powers (and their IDs) currently implemented:
 * **power.origins.lava_strider**: `origins:lava_strider`
 * **Need for Mobility**: `origins:light_armor`
 * **Like Water**: `origins:like_water`
+* **Large Appetite**: `origins:more_exhaustion`
 * **Brittle Bones**: `origins:more_kinetic_damage`
+* **Sturdy Skin**: `origins:natural_armor`
 * **Nether Inhabitant**: `origins:nether_spawn`
 * **Nine Lives**: `origins:nine_lives`
 * _Hidden_: `origins:no_cobweb_slowdown`
+* **power.origins.no_ranged_weapons**: `origins:no_ranged_weapons`
+* **Unwieldy**: `origins:no_shield`
 * **Phasing**: `origins:phasing`
 * **Scared of Gourds**: `origins:pumpkin_hate`
 * **Catlike Appearance**: `origins:scare_creepers`
+* **Hoarder**: `origins:shulker_inventory`
 * **Featherweight**: `origins:slow_falling`
 * **Strong Ankles**: `origins:sprint_jump`
+* **Strong Arms**: `origins:strong_arms`
 * **Fins**: `origins:swim_speed`
 * **Tailwind**: `origins:tailwind`
 * **Teleportation**: `origins:throw_ender_pearl`
