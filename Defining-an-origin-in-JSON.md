@@ -41,3 +41,15 @@ Here's a description of every key the Origin JSON format:
 `loading_priority`, integer, default = 0: _Origins with higher loading priority override origins registered under the same ID with a lower loading priority. Use a value greater than 0 if you want to override origins added by the mod itself._
 
 `unchoosable`, boolean, default = false: _If this is set to true, the origin will not be shown in the origin selection screen and cannot be chosen._
+
+`upgrade`, Upgrade object, optional: _Defines an origin this origin will change into when an advancement is reached by the player. (Requires v0.3.0 or later)_
+
+
+An Upgrade JSON object has the following keys:
+
+`condition`, string: _ID of the advancement which is required for this upgrade to trigger._
+
+`origin`, string: _ID of the origin to upgrade to._
+
+`announcement`, string: _Translation key or literal text which will be displayed for aplayer who acquires this upgrade._
+
