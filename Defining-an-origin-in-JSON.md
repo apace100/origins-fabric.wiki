@@ -16,7 +16,22 @@ Origins are defined in JSON files. Let's use these to create a fictional new ori
 
 This is the JSON file defining our new _Supermorph_ origin. We put it in `data/originsuperpack/origins/supermorph.json`. In general, the file location should be as follows: `data/<namespace>/origins/<path>.json`. You can also use the namespace `origins` and the name of an existing origin, such as `avian`, in order to override the origin defined by the default mod: `data/origins/origins/avian.json`.
 
-When you put the file in the correct file structure of a data pack and put it into a world (either when you create the world, or after the world is loaded drag it into the world's `datapacks` folder), the new origin should appear in the list with the icon of a slimeball.
+When you put the file in the correct file structure of a data pack and put it into a world (either when you create the world, or after the world is loaded drag it into the world's `datapacks` folder), the new origin still does not appear (at least not in v0.3.0 and above)! Why? **Layers.**
+
+The new origin still needs to be added to the origin layer. Layers are Origins' way of allowing players to have multiple origins. By default, there is only one layer, `origins:origin`. If you wanted, you could create your own layer and allow players to select a second origin! Here's how to add our origin to the default origin layer though: we need to create a layer file with the same ID of the layer we want to add to. This means our file should be located in `data/origins/origin_layers/origin.json`. The file content would then look like this:
+
+```json
+{
+	"replace": false,
+	"origins": [
+		"originsuperpack:supermorph"
+	]
+}
+```
+
+`replace` just tells Origins that we want to add to the already existing layer, instead of replacing it entirely. The `origins` field meanwhile specifies the IDs of the origins we want to append to the layer. See below for a complete description of the layer format (which is relevant if you want to create your own layer).
+
+Now, our newly created _Supermorph_ origin should show up, along with a nice slimeball icon, in the list.
 
 However, the origin still doesn't display a correct name or description. For that, you'd need to add a [resource pack](https://minecraft.gamepedia.com/Resource_Pack) as well, with a translation for the language you're playing in (probably `en_us.json`):
 ```json
@@ -53,3 +68,12 @@ An Upgrade JSON object has the following keys:
 
 `announcement`, string: _Translation key or literal text which will be displayed for aplayer who acquires this upgrade._
 
+***
+
+Here's a complete description of every key in the layer JSON format:
+
+`order`, integer, default = last: _Layers with higher order values will be shown to the player after layers with lower order values when choosing or viewing the origins._
+
+`origins`, array of strings: _IDs of origins which are allowed in the layer._
+
+`enabled`, boolean, default = true: _Whether players can actually have an origin in this layer. Mainly useful for disabling already existing layers._
