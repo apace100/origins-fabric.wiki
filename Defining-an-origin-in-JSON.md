@@ -57,7 +57,7 @@ Here's a description of every key the Origin JSON format:
 
 `unchoosable`, boolean, default = false: _If this is set to true, the origin will not be shown in the origin selection screen and cannot be chosen._
 
-`upgrade`, Upgrade object, optional: _Defines an origin this origin will change into when an advancement is reached by the player. (Requires v0.3.0 or later)_
+`upgrades`, array of Upgrade objects, optional: _Defines origins this origin will change into when an advancement is reached by the player. (Requires v0.3.0 or later)_
 
 
 An Upgrade JSON object has the following keys:
