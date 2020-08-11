@@ -59,6 +59,10 @@ Here's a description of every key the Origin JSON format:
 
 `upgrades`, array of Upgrade objects, optional: _Defines origins this origin will change into when an advancement is reached by the player. (Requires v0.3.0 or later)_
 
+`name`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the name of the origin, instead of the default generated one._
+
+`description`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the description of the origin, instead of the default generated one._
+
 
 An Upgrade JSON object has the following keys:
 
@@ -77,3 +81,5 @@ Here's a complete description of every key in the layer JSON format:
 `origins`, array of strings: _IDs of origins which are allowed in the layer._
 
 `enabled`, boolean, default = true: _Whether players can actually have an origin in this layer. Mainly useful for disabling already existing layers._
+
+`name`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the name of the layer, instead of the default generated one._
