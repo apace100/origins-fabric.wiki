@@ -59,9 +59,9 @@ Here's a description of every key the Origin JSON format:
 
 `upgrades`, array of Upgrade objects, optional: _Defines origins this origin will change into when an advancement is reached by the player. (Requires v0.3.0 or later)_
 
-`name`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the name of the origin, instead of the default generated one._
+`name`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the name of the origin, instead of the default generated one. (Requires v0.3.5 or later)_
 
-`description`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the description of the origin, instead of the default generated one._
+`description`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the description of the origin, instead of the default generated one. (Requires v0.3.5 or later)_
 
 
 An Upgrade JSON object has the following keys:
@@ -70,7 +70,7 @@ An Upgrade JSON object has the following keys:
 
 `origin`, string: _ID of the origin to upgrade to._
 
-`announcement`, string: _Translation key or literal text which will be displayed for aplayer who acquires this upgrade._
+`announcement`, string: _Translation key or literal text which will be displayed for a player who acquires this upgrade._
 
 ***
 
