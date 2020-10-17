@@ -1,4 +1,4 @@
-Player Condition. Checks whether the player is submerged in a fluid of a specific tag (submerged means: eyes are inside that fluid).
+[[Player Condition]]. Checks whether the player is submerged in a fluid of a specific tag (submerged means: eyes are inside that fluid).
 
 Type ID: `origins:submerged_in`
 
