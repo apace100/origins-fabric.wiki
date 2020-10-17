@@ -1,4 +1,4 @@
-[[Damage Condition]]. Checks whether the damage was of a specified amount.
+[[Damage Condition]]. Checks whether the damage is of a specified amount.
 
 Type ID: `origins:amount`
 
