@@ -22,6 +22,7 @@
 * [[Modify Swim Speed]]
 * [[Modify Lava Speed]]
 * [[Nether Spawn]]
+* [[Night Vision]]
 * [[Particle]]
 * [[Phasing]]
 * [[Prevent Item Use]]
