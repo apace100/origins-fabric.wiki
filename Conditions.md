@@ -2,10 +2,10 @@ Conditions are Origins' main way of defining more complex functionality of power
 
 They are grouped by the type of object they act on, such as players, blocks or items:
 
-* [[List of player conditions]]
-* [[List of item conditions]]
-* [[List of block conditions]]
-* [[List of damage conditions]]
+* [[Player Condition]]
+* [[Block Condition]]
+* [[Item Condition]]
+* [[Damage Condition]]
 
 However, you are always able to use two special conditions: `origins:and` and `origins:or`. They take in an array of other conditions of the required type and combine them via the logical operator `and` and `or`, respectively. See [[AND Condition]] and [[OR Condition]] for details.
 
