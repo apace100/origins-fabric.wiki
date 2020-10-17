@@ -1,0 +1,4 @@
+* [[Amount]]
+* [[Fire]]
+* [[Name]]
+* [[Projectile]]
