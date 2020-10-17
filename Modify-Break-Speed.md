@@ -8,4 +8,4 @@ Type ID: `origins:modify_break_speed`
 
 `modifier`, [[Attribute Modifier]], optional: _If set, this modifier will apply to the break speed._
 
-`modifiers`, array of [[Attribute Modifier]]s, optional: _If set, this modifier will apply to the break speed._
+`modifiers`, array of [[Attribute Modifier]]s, optional: _If set, these modifiers will apply to the break speed._
