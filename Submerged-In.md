@@ -4,4 +4,4 @@ Type ID: `origins:submerged_in`
 
 **Fields:**
 
-`fluid`, string: ID of the fluid tag that should be checked. Most important examples: `minecraft:water` and `minecraft:lava`.
+`fluid`, string: _ID of the fluid tag that should be checked. Most important examples: `minecraft:water` and `minecraft:lava`._
