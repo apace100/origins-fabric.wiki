@@ -1,4 +1,4 @@
-Player Condition. Checks whether the player has a specific status effect in a given amplifier and/or duration range.
+[[Player Condition]]. Checks whether the player has a specific status effect in a given amplifier and/or duration range.
 
 Type ID: `origins:status_effect`
 
