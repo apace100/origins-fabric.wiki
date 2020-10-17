@@ -1,4 +1,4 @@
-Player Condition. Checks whether the player is currently sprinting.
+[[Player Condition]]. Checks whether the player is currently sprinting.
 
 Type ID: `origins:sprinting`
 
