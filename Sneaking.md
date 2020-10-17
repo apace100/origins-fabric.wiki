@@ -1,4 +1,4 @@
-Player Condition. Checks whether the player is currently sneaking.
+[[Player Condition]]. Checks whether the player is currently sneaking.
 
 Type ID: `origins:sneaking`
 
