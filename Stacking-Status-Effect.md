@@ -10,6 +10,6 @@ Type ID: `origins:stacking_status_effect`
 
 `duration_per_stack`, int: _When the status effects are applied, their duration will be `stacks * duration_per_stack` in ticks._
 
-`effect`, [[Status Effect (Data Type)]], optional: _If set, this status effect will be applied by this power._
+`effect`, [[Status Effect Instance]], optional: _If set, this status effect will be applied by this power._
 
-`effects`, array of [[Status Effect (Data Type)]], optional: _If set, these status effects will be applied by this power._
+`effects`, array of [[Status Effect Instance]], optional: _If set, these status effects will be applied by this power._
