@@ -1,6 +1,6 @@
 [[Power Type]]. Prevents status effects from being applied to the player.
 
-Type ID: `origins:attribute`
+Type ID: `origins:effect_immunity`
 
 **Fields:**
 
