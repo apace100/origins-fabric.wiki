@@ -1,4 +1,4 @@
-Block Condition. Checks whether a certain amount of blocks adjacent to the block in question fulfill a certain block condition.
+[[Block Condition]]. Checks whether a certain amount of blocks adjacent to the block in question fulfill a certain block condition.
 
 Type ID: `origins:adjacent`
 
