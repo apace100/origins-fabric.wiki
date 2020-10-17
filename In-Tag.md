@@ -1,4 +1,4 @@
-Block Condition. Checks whether the block is in a specified tag.
+[[Block Condition]]. Checks whether the block is in a specified tag.
 
 Type ID: `origins:in_tag`
 
