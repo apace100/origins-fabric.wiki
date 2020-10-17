@@ -12,4 +12,4 @@ Type ID: `origins:stacking_status_effect`
 
 `effect`, [[Status Effect Instance]], optional: _If set, this status effect will be applied by this power._
 
-`effects`, array of [[Status Effect Instance]], optional: _If set, these status effects will be applied by this power._
+`effects`, array of [[Status Effect Instance]]s, optional: _If set, these status effects will be applied by this power._
