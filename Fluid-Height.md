@@ -1,4 +1,4 @@
-Player Condition. Checks how high a specific fluid is at the player. A fluid height of 0 means the player is not touching the fluid.
+[[Player Condition]]. Checks how high a specific fluid is at the player. A fluid height of 0 means the player is not touching the fluid.
 
 Type ID: `origins:fluid_height`
 
