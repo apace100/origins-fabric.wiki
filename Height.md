@@ -1,4 +1,4 @@
-Block Condition. Compares the y position of the block to a value.
+[[Block Condition]]. Compares the y position of the block to a value.
 
 Type ID: `origins:height`
 
