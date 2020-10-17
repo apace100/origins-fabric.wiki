@@ -8,8 +8,6 @@
 
 [[Defining a power in JSON]]
 
-[[Defining a power in JSON]]
-
 [[Origin conditions in layers]]
 
 ***
