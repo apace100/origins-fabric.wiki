@@ -1,4 +1,4 @@
-Block Condition. Checks whether the block is a certain block (by ID).
+[[Block Condition]]. Checks whether the block is a certain block (by ID).
 
 Type ID: `origins:block`
 
