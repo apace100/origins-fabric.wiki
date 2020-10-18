@@ -2,13 +2,27 @@
 
 ***
 
-**Tutorials**
+**Tutorials (Data packs)**
 
 [[Defining an origin in JSON]]
 
 [[Defining a power in JSON]]
 
 [[Origin conditions in layers]]
+
+***
+
+**Tutorials (Add-ons)**
+
+[[Workspace Setup]]
+
+[[Creating a new power type]]
+
+[[Adding a new condition]]
+
+[[Creating a new condition type]]
+
+[[Working with more unique powers]]
 
 ***
 
