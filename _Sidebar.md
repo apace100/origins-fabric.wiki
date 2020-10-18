@@ -18,6 +18,8 @@
 
 [[Creating a new power type]]
 
+[[Defining a new data type]]
+
 [[Adding a new condition]]
 
 [[Creating a new condition type]]
