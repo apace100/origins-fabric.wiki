@@ -4,12 +4,19 @@ Before you start, let me just say that I assume you have worked with Fabric befo
 
 To begin developing an add-on, you need to set up your workspace. The first step is setting it up like any other Fabric modding workspace, outlined here: https://fabricmc.net/wiki/tutorial:setup
 
-Once that's done, you should be able to add Origins to your gradle build script, so that the workspace automatically downloads the mod. In your `build.gradle` file, add JitPack as a Maven repository if you haven't already:
+Once that's done, you should be able to add Origins to your gradle build script, so that the workspace automatically downloads the mod. In your `build.gradle` file, add the following Maven repositories if you don't have them already:
 ```
 repositories {
-    maven {
-	url 'https://jitpack.io'
-    }
+	maven {
+		url 'https://jitpack.io'
+	}
+	maven {
+		name = "AdrianTodt's Maven"
+		url = "https://dl.bintray.com/adriantodt/maven"
+	}
+	maven {
+		url "https://maven.jamieswhiteshirt.com/libs-release/"
+	}
 }
 ```
 Note: this block goes into the file directly (at the top level); do **not** add JitPack to the `publishing { repositories { ... } }` you see at the bottom of your `build.gradle`.
