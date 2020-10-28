@@ -4,4 +4,4 @@ An operation used by [[Attribute Modifier]]s. Describes which calculation will b
 
 `multiply_base`: Adds (or subtracts) a portion of the base value: NewValue = BaseValue + (BaseValue * ModifierValue)
 
-`multiply_total`: Multiplies the total value by this value: NewTotalValue = TotalValue * ModifierValue
+`multiply_total`: Multiplies the total value by this value: NewTotalValue = TotalValue * (1 + ModifierValue)
