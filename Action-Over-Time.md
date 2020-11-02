@@ -19,7 +19,7 @@ Type ID: `origins:action_over_time`
   },
   "interval": 20,
   "condition": {
-    "origins:on_fire"
+    "type": "origins:on_fire"
   }
 }
 ```
