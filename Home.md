@@ -12,8 +12,7 @@ Origins is a Minecraft mod developed for Fabric. It allows players to choose an 
 - There is an "Orb of Origin" item available in the creative menu. It's a consumable that allows players to change their origin. If you want this to be obtainable in survival, add a crafting recipe via a data pack. 
 - I'm still looking into making the mod more data-driven, specifically allowing users to create and change not only origins but also powers via data packs, but it might take a while.
 
-**Table of content:**
-* [[List of origins]]
-* [[How to add, change or remove origins via data packs|Defining an origin in JSON]]
-* [[List of powers]]
+**Helpful Links:**
 * [[Example data packs|https://github.com/apace100/origins-example-packs]]
+* [Minecraft Wiki: Data Pack](https://minecraft.gamepedia.com/Data_Pack)
+* [Minecraft Wiki: Creating a data pack](https://minecraft.gamepedia.com/Tutorials/Creating_a_data_pack)
