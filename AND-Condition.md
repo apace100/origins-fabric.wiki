@@ -21,4 +21,4 @@ Type ID: `origins:and`
 }
 ```
 
-This condition added to a power will make sure the power is only active during day and while the player is invisible.
+This condition added to a power will make sure the power is only active when it is both day _and_ the player is invisible.
