@@ -25,7 +25,12 @@ Type ID: `origins:self_action_when_hit`
       "duration": 200
     } 
   },
+  "damage_condition": {
+    "type": "origins:amount",
+    "comparison": ">=",
+    "compare_to": 6.0
+  },
   "cooldown": 1200
 }
 ```
-When a player with this power is damaged by 4 hearts or more damage in a single hit, they gain a Regeneration II effect for 10 seconds. This has a cooldown of one minute.
+When a player with this power is damaged by 3 hearts or more damage in a single hit, they gain a Regeneration II effect for 10 seconds. This has a cooldown of one minute.
