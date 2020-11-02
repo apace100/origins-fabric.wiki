@@ -36,6 +36,22 @@
 
 [[List of power types]]
 
+[[List of player conditions]]
+
+[[List of block conditions]]
+
+[[List of item conditions]]
+
+[[List of damage conditions]]
+
+[[List of entity actions]]
+
+[[List of block actions]]
+
+[[List of item actions]]
+
+[[List of vanilla damage source names]]
+
 ***
 
 **Data Types**
