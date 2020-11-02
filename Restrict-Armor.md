@@ -1,4 +1,4 @@
-[[Power Type]]. Blocks the player from equipping items as armor (via right-click, from dispensing, and by dragging them over in the inventory).
+[[Power Type]]. Blocks the player from equipping items as armor (via right-click, from dispensing, and by dragging them over in the inventory). Does **NOT** support a `condition`, use [[Conditioned Restrict Armor]] instead if you need one.
 
 Type ID: `origins:restrict_armor`
 
