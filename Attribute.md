@@ -1,4 +1,4 @@
-[[Power Type]]. Applies one or more attribute modifiers. Does **NOT** support a `condition`.
+[[Power Type]]. Applies one or more attribute modifiers. Does **NOT** support a `condition`, use [[Conditioned Attribute]] instead if you need one.
 
 Type ID: `origins:attribute`
 
