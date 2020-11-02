@@ -11,3 +11,22 @@ Type ID: `origins:self_action_on_hit`
 `cooldown`, int: _Interval of ticks this power needs to recharge before the action can be executed again._
 
 `hud_render`, [[Hud Render]], optional: _If set, the cooldown of this power is visualized on the HUD in the specified way._
+
+**Example:**
+
+```json
+{
+  "type": "origins:self_action_on_hit",
+  "entity_action": {
+    "type": "origins:heal",
+    "amount": 8.0
+  },
+  "damage_condition": {
+    "type": "origins:amount",
+    "comparison": ">=",
+    "compare_to": 10.0
+  },
+  "cooldown": 20
+}
+```
+When a player with this power manages to deal 5 hearts or more damage in a single hit, they will heal for 4 hearts.
