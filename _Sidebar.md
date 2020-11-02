@@ -40,7 +40,7 @@
 
 **Data Types**
 
-[[Power Type]]
+[[Actions]]
 
 [[Conditions]]
 
