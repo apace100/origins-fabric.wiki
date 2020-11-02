@@ -8,6 +8,8 @@ Type ID: `origins:phasing`
 
 `blacklist`, boolean, default = false: _If set to true, the `block_condition` will define which blocks the player can NOT move through._
 
-`render_type`, string: _Either "remove_blocks" or "blindness" - defines how the phasing will look. Blindness does not work fully yet._
+`render_type`, string, default = "blindness": _Either "remove_blocks" or "blindness" - defines how the phasing will look when inside a block._
 
-`view_distance`, float: _How far the player can look through walls while phasing. Does not work fully yet._
+`view_distance`, float, default = 10.0: _How far the player can look through walls while phasing with the "blindness" `render_type`._
+
+`phase_down_condition`, [[Player Condition]], optional: _When specified, this condition needs to be fulfilled in order for blocks below the player to become phasable. Defaults to a condition which checks for sneaking._
