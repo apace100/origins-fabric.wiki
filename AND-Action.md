@@ -27,4 +27,4 @@ Type ID: `origins:and`
 }
 ```
 
-This action will exhaust the player (reduce their saturation/food level) and then immediately apply a 5 second Regeneration I effect.
+This action will exhaust the player (reduce their saturation/food level) and then immediately apply a 5 second Regeneration II effect.
