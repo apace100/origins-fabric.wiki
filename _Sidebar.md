@@ -55,3 +55,5 @@
 [[Hud Render]]
 
 [[Status Effect Instance]]
+
+[[Damage Source]]
