@@ -11,3 +11,17 @@ Type ID: `origins:attacker_action_when_hit`
 `cooldown`, int: _Interval of ticks this power needs to recharge before the action can be executed again._
 
 `hud_render`, [[Hud Render]], optional: _If set, the cooldown of this power is visualized on the HUD in the specified way._
+
+**Example:**
+
+```json
+{
+  "type": "origins:attacker_action_when_hit",
+  "entity_action": {
+    "type": "origins:add_velocity",
+    "y": 2
+  },
+  "cooldown": 20
+}
+```
+When a mob or player attacks a player with this power, they will get thrown upwards into the air.
