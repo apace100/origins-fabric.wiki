@@ -11,3 +11,21 @@ Type ID: `origins:self_action_when_hit`
 `cooldown`, int: _Interval of ticks this power needs to recharge before the action can be executed again._
 
 `hud_render`, [[Hud Render]], optional: _If set, the cooldown of this power is visualized on the HUD in the specified way._
+
+**Example:**
+
+```json
+{
+  "type": "origins:self_action_when_hit",
+  "entity_action": {
+    "type": "origins:apply_effect",
+    "effect": {
+      "effect": "minecraft:regeneration",
+      "amplifier": 1,
+      "duration": 200
+    } 
+  },
+  "cooldown": 1200
+}
+```
+When a player with this power is damaged by 4 hearts or more damage in a single hit, they gain a Regeneration II effect for 10 seconds. This has a cooldown of one minute.
