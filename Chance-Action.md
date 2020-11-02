@@ -1,6 +1,6 @@
 Usable as any action. Executes the provided action only with a given random chance.
 
-Type ID: `origins:and`
+Type ID: `origins:chance`
 
 **Fields:**
 
