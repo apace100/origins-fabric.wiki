@@ -2,8 +2,8 @@ Actions are, along-side [[Conditions]], Origins' way of serializing (= making da
 
 They are grouped by the type of object they act on, such as entities, blocks or items:
 
-* [[Entity Action]]
-* [[Block Action]]
-* [[Item Action]]
+* [[Entity Action]] ([[List of entity actions]])
+* [[Block Action]] ([[List of block actions]])
+* [[Item Action]] ([[List of item actions]])
 
 However, you are always able to use these special "meta" actions: `origins:and`, `origins:chance` and `origins:if_else`. See [[AND Action]], [[Chance Action]] and [[If-Else Action]] for details.
