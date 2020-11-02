@@ -7,3 +7,20 @@ Type ID: `origins:action_over_time`
 `entity_action`, [[Entity Action]]: _The action to execute on the player._
 
 `interval`, int: _Interval of ticks between subsequent executions of the action._
+
+**Example:**
+
+```json
+{
+  "type": "origins:action_over_time",
+  "entity_action": {
+    "type": "origins:set_on_fire",
+    "duration": 4
+  },
+  "interval": 20,
+  "condition": {
+    "origins:on_fire"
+  }
+}
+```
+When a player with this power is burning, the power will set the player on fire for 4 seconds every second. Effectively, this power makes players burn forever once set on fire, unless they extinguish themselves by stepping in water.
