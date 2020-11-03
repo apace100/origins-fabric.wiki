@@ -2,3 +2,5 @@
 * [[Block]]
 * [[In Tag]]
 * [[Adjacent]]
+* [[Replacable]]
+* [[Attachable]]
