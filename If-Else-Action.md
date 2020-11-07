@@ -15,7 +15,7 @@ Type ID: `origins:if_else`
 "entity_action": {
   "type": "origins:if_else",
   "condition": {
-    "type": "origins:is_fall_flying"
+    "type": "origins:fall_flying"
   },
   "if_action": {
     "type": "origins:set_on_fire",
