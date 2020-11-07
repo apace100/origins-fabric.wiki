@@ -13,16 +13,22 @@ Type ID: `origins:if_else`
 **Example:**
 ```json
 "entity_action": {
-  "type": "origins:chance",
-  "action": {
+  "type": "origins:if_else",
+  "condition": {
+    "type": "origins:is_fall_flying"
+  },
+  "if_action": {
     "type": "origins:set_on_fire",
     "duration": 5
   },
-  "chance": 0.4
+  "else_action": {
+    "type": "origins:heal",
+    "amount": 6
+  }
 }
 ```
 
-This action has a 40% chance to set the player on fire for 5 seconds.
+This action will set the target on fire if they are in Elytra flight, or, if not in Elytra flight, will heal the target. The `else_action` can be omitted to just execute nothing if the `condition` doesn't hold.
 
 
 **Notes:**
