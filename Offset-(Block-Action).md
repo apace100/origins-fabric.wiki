@@ -1,6 +1,6 @@
 [[Block Action]]. A meta-action which instead applies the provided [[Block Action]] at a point position from the current position.
 
-Type ID: `origins:set_block`
+Type ID: `origins:offset`
 
 **Fields:**
 
