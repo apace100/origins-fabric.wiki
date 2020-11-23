@@ -22,3 +22,5 @@
 * [[Equipped Item]]
 * [[Attribute (Condition)]]
 * [[Swimming (Condition)]]
+* [[Resource (Condition)]]
+* [[Air]]
