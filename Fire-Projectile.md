@@ -17,3 +17,5 @@ Type ID: `origins:fire_projectile`
 `sound`, string, optional: _When defined, this is the ID of the sound event that will be played when the power is used._
 
 `hud_render`, [[Hud Render]]: _Specifies how and if a cooldown bar is rendered._
+
+`tag`, string, optional: _NBT data of the entity._
