@@ -4,4 +4,4 @@
 * [[Adjacent]]
 * [[Replacable]]
 * [[Attachable]]
-* [[Offset]]
+* [[Offset (Block Condition)]]
