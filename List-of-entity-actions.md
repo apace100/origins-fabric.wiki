@@ -11,3 +11,5 @@
 * [[Spawn Effect Cloud]]
 * [[Extinguish]]
 * [[Execute Command]]
+* [[Change Resource]]
+* [[Feed]]
