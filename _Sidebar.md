@@ -44,6 +44,8 @@
 
 [[List of damage conditions]]
 
+[[List of fluid conditions]]
+
 [[List of entity actions]]
 
 [[List of block actions]]
@@ -73,3 +75,5 @@
 [[Status Effect Instance]]
 
 [[Damage Source]]
+
+[[Positioned Item Stack]]
