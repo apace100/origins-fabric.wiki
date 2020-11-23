@@ -47,5 +47,5 @@
 * [[Walk On Fluid]]
 * [[Shader]]
 * [[Shaking]]
-* [[Resource]]
+* [[Resource (Power Type)]]
 * [[Modify Food]]
