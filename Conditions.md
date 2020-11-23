@@ -6,6 +6,7 @@ They are grouped by the type of object they act on, such as players, blocks or i
 * [[Block Condition]] ([[List of block conditions]])
 * [[Item Condition]] ([[List of item conditions]])
 * [[Damage Condition]] ([[List of damage conditions]])
+* [[Fluid Condition]] ([[List of fluid conditions]])
 
 However, you are always able to use two special conditions: `origins:and` and `origins:or`. They take in an array of other conditions of the required type and combine them via the logical operator `and` and `or`, respectively. See [[AND Condition]] and [[OR Condition]] for details.
 
