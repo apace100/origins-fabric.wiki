@@ -1,4 +1,4 @@
-[[Block Action]]. A meta-action which instead applies the provided [[Block Action]] at a point position from the current position.
+[[Block Action]]. A meta-action which instead applies the provided [[Block Action]] at a position offset from the current position.
 
 Type ID: `origins:offset`
 
