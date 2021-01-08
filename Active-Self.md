@@ -4,7 +4,7 @@ Type ID: `origins:active_self`
 
 **Fields:**
 
-`entity_action`, [[Entity Action]]: _The action to execute on the attacker._
+`entity_action`, [[Entity Action]]: _The action to execute on the player._
 
 `cooldown`, int: _Interval of ticks this power needs to recharge before the action can be executed again._
 
