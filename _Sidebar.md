@@ -10,6 +10,8 @@
 
 [[Origin conditions in layers]]
 
+[Video Tutorial by CandyCaneCazoo](https://www.youtube.com/watch?v=jId0Fw4w2PQ)
+
 ***
 
 **Tutorials (Add-ons)**
