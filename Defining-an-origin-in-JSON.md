@@ -8,7 +8,7 @@ Origins are defined in JSON files. Let's use these to create a fictional new ori
 		"origins:throw_ender_pearl",
 		"origins:fresh_air"
 	],
-	"icon": "minecraft:slimeball",
+	"icon": "minecraft:slime_ball",
 	"order": 4,
 	"impact": 1
 }
