@@ -17,3 +17,4 @@ Origins is a Minecraft mod developed for Fabric. It allows players to choose an 
 * [[Example data packs|https://github.com/apace100/origins-example-packs]]
 * [Minecraft Wiki: Data Pack](https://minecraft.gamepedia.com/Data_Pack)
 * [Minecraft Wiki: Creating a data pack](https://minecraft.gamepedia.com/Tutorials/Creating_a_data_pack)
+* [Video Tutorial for creating custom origins with data packs by CandyCaneCazoo](https://www.youtube.com/watch?v=jId0Fw4w2PQ)
