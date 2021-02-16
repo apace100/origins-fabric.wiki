@@ -4,7 +4,7 @@ Type ID: `origins:modify_player_spawn`
 
 **Fields:**
 
-`dimension`, string: _ID of the dimension the player should spawn in. Vanilla dimensions are `minecraft:overworld`, `minecraft:the_nether` and `minecraft:the_end`._
+`dimension`, string: _ID of the dimension the player should spawn in. Vanilla dimensions are `minecraft:overworld`, `minecraft:the_nether` and `minecraft:the_end`, but IDs of custom/modded dimensions should also work._
 
 `structure`, string, optional: _ID of the structure the player should spawn in. Keep in mind that the structure needs to generate in the specified dimension!_
 
