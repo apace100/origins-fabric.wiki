@@ -13,3 +13,4 @@
 * [[Execute Command]]
 * [[Change Resource]]
 * [[Feed]]
+* [[Add XP]]
