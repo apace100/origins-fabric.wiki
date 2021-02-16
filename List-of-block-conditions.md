@@ -6,3 +6,6 @@
 * [[Attachable]]
 * [[Offset (Block Condition)]]
 * [[Fluid]]
+* [[Movement Blocking]]
+* [[Light Blocking]]
+* [[Waterloggable]]
