@@ -22,7 +22,7 @@
 * [[Modify Jump]]
 * [[Modify Swim Speed]]
 * [[Modify Lava Speed]]
-* [[Nether Spawn]]
+* [[Modify Player Spawn]]
 * [[Night Vision]]
 * [[Particle]]
 * [[Phasing]]
@@ -49,3 +49,4 @@
 * [[Shaking]]
 * [[Resource (Power Type)]]
 * [[Modify Food]]
+* [[Modify XP Gain]]
