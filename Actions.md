@@ -6,4 +6,4 @@ They are grouped by the type of object they act on, such as entities, blocks or 
 * [[Block Action]] ([[List of block actions]])
 * [[Item Action]] ([[List of item actions]])
 
-However, you are always able to use these special "meta" actions: `origins:and`, `origins:chance` and `origins:if_else`. See [[AND Action]], [[Chance Action]] and [[If-Else Action]] for details.
+However, you are always able to use these special "meta" actions: `origins:and`, `origins:chance`, `origins:if_else` and `origins:choice`. See [[AND Action]], [[Chance Action]], [[If-Else Action]] and [[Choice Action]] for details.
