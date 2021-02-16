@@ -19,3 +19,5 @@ Type ID: `origins:fire_projectile`
 `hud_render`, [[Hud Render]]: _Specifies how and if a cooldown bar is rendered._
 
 `tag`, string, optional: _NBT data of the entity._
+
+`key`, [[Key]], default = "primary": _Which active key this power should respond to._
