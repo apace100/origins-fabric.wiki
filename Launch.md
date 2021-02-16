@@ -11,3 +11,5 @@ Type ID: `origins:launch`
 `sound`, string, optional: _When defined, this is the ID of the sound event that will be played when the power is used._
 
 `hud_render`, [[Hud Render]]: _Specifies how and if a cooldown bar is rendered._
+
+`key`, [[Key]], default = "primary": _Which active key this power should respond to._
