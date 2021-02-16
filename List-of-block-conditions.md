@@ -8,4 +8,4 @@
 * [[Fluid]]
 * [[Movement Blocking]]
 * [[Light Blocking]]
-* [[Waterloggable]]
+* [[Water Loggable]]
