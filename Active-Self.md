@@ -10,6 +10,8 @@ Type ID: `origins:active_self`
 
 `hud_render`, [[Hud Render]]: _Determines how the cooldown of this power is visualized on the HUD._
 
+`key`, [[Key]], default = "primary": _Which active key this power should respond to._
+
 **Example:**
 
 ```json
