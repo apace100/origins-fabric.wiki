@@ -2,3 +2,4 @@
 * [[Ingredient]]
 * [[Armor Value]]
 * [[Harvest Level]]
+* [[Enchantment]]
