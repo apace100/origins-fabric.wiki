@@ -16,7 +16,7 @@ Type ID: `origins:add_velocity`
 ```json
 "entity_action": {
   "type": "origins:add_velocity",
-  "y": 2,
+  "y": 2
 }
 ```
 Launches the entity upwards into the air.
