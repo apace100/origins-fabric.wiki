@@ -41,6 +41,8 @@ However, the origin still doesn't display a correct name or description. For tha
 }
 ```
 
+Instead of adding these to a resource pack though, which would be required on the client-side, Origins also allows setting a name and description in the datapack. To do that, just add a `name` and a `description` field to the JSON file defining your origin! 
+
 ***
 
 Here's a description of every key the Origin JSON format:
