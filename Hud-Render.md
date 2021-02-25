@@ -4,6 +4,6 @@ A data type used in powers which have the possibility for displaying a cooldown 
 
 `should_render`, boolean, default = true: _Whether the bar should actually be visible._
 
-`sprite_location`, string, default = "origins:textures/gui/resource_bar.png": _The path to the file in the resource pack which contains what the bar looks like._
+`sprite_location`, string, default = "origins:textures/gui/resource_bar.png": _The path to the file in the resource pack which contains what the bar looks like. See [[List of resource bar files]] for a list of files included by default in the mod._
 
 `bar_index`, int: _The indexed position of the bar on the sprite to use._
