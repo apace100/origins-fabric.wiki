@@ -56,6 +56,8 @@
 
 [[List of vanilla damage source names]]
 
+[[List of resource bar files]]
+
 ***
 
 **Data Types**
