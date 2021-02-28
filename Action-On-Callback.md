@@ -12,6 +12,10 @@ Type ID: `origins:action_on_callback`
 
 `entity_action_removed`, [[Entity Action]], optional: _If set, this action will be executed on the player when the power is removed._
 
+`entity_action_added`, [[Entity Action]], optional: _If set, this action will be executed on the player when the power is added._
+
+`entity_action_lost`, [[Entity Action]], optional: _If set, this action will be executed on the player when the power is lost._
+
 **Example:**
 
 ```json
