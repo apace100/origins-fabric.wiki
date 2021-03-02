@@ -5,6 +5,7 @@ That means you can change and add powers via data packs.
 In order for the game to load powers, they have to go in the correct path of the data pack. The full path of a power file should look like this: `data/<namespace>/powers/<power_id>.json`.
 
 By default, a power JSON only has a few fields:
+
 `type`, string: _The most important field. ID of a power type, defining how this power behaves and which other fields are required. See [[List of power types]] for a list of which values this field may take._
 
 `hidden`, boolean, default = false: _If set to true, this power will not show up in the list of powers an origin has._
