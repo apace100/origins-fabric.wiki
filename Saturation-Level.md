@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the player's saturation level (the invisible value of how "full" you are, i.e. how long it takes before your hunger meter actually goes down).
+[[Entity Condition]]. Checks the player's saturation level (the invisible value of how "full" you are, i.e. how long it takes before your hunger meter actually goes down).
 
 Type ID: `origins:saturation_level`
 
