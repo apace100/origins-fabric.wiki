@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the bounding box of the player collides with any block.
+[[Entity Condition]]. Checks whether the bounding box of the player collides with any block.
 
 Type ID: `origins:block_collision`
 
