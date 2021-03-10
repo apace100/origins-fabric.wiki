@@ -1,6 +1,6 @@
 Conditions are Origins' main way of defining more complex functionality of powers in the new data-driven system (v0.4.0 or higher).
 
-They are grouped by the type of object they act on, such as players, blocks or items:
+They are grouped by the type of object they act on, such as living beings, blocks or items:
 
 * [[Entity Condition]] ([[List of entity conditions]])
 * [[Block Condition]] ([[List of block conditions]])
