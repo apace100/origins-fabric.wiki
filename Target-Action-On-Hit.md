@@ -12,6 +12,8 @@ Type ID: `origins:target_action_on_hit`
 
 `hud_render`, [[Hud Render]], optional: _If set, the cooldown of this power is visualized on the HUD in the specified way._
 
+`target_condition`, [[Entity Condition]], optional: _If set, the action will only be triggered when a target matching this condition is hit._
+
 **Example:**
 
 ```json
