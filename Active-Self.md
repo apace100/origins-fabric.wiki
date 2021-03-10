@@ -1,13 +1,37 @@
 [[Power Type]]. Executes an entity action on the player when the player uses the active power keybind (default: G).
 
-Type ID: `origins:action_on_block_break`
-
-**Fields:**
+Type ID: `origins:active_self`
 
 `entity_action`, [[Entity Action]]: _The action to execute on the player._
 
-`block_action`, [[Block Action]]: _The action to execute on the block._
+`cooldown`, int: _Interval of ticks this power needs to recharge before the action can be executed again._
 
-`block_condition`, [[Block Condition]], optional: _When set, the actions will only trigger when this block condition is met._
+`hud_render`, [[Hud Render]]: _Determines how the cooldown of this power is visualized on the HUD._
 
-`only_when_harvested`, boolean, default = true: _If this is true, the actions will only execute when the player succeeds in harvesting the block (e.g. they will not trigger when stone is broken by hand)._
+`key`, [[Key]], default = "primary": _Which active key this power should respond to._
+
+**Example:**
+
+```json
+{
+  "type": "origins:active_self",
+  "entity_action": {
+    "type": "origins:if_else",
+    "condition": {
+      "type": "origins:on_fire"
+    },
+    "if_action": {
+      "type": "origins:extinguish"
+    },
+    "else_action": {
+      "type": "origins:set_on_fire",
+      "duration": 8
+    }
+  },
+  "cooldown": 20,
+  "hud_render": {
+    "should_render": false
+  }
+}
+```
+This power allows players to press G in order to set themselves on fire for 8 seconds, or, if they are already burning, extinguish themselves.
