@@ -1,5 +1,7 @@
-A string which specifies a keybinding. This can either be:
+A data type used in active powers to define which key they should react to.
 
-`primary`: Corresponds to the default active keybinding "G".
+**Fields:**
 
-`secondary`: Corresponds to a second, separate, keybinding to use for active powers, which by default is not bound to a specific key. Players will have to assign a key to the secondary keybinding in the Controls menu if they want to use a power which utilizes this.
+`key`, string: _A string specifying the keybinding. See [[List of keybindings]] for possible values._
+
+`continuous`, boolean, default = false: _Whether the keybinding should only trigger the power on the first frame the key is held down, or, if set to true, continuously on each frame while the key is held._
