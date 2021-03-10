@@ -2,6 +2,8 @@
 
 Type ID: `origins:self_action_on_kill`
 
+**Fields:**
+
 `entity_action`, [[Entity Action]]: _The action to execute on the player._
 
 `damage_condition`, [[Damage Condition]], optional: _If set, the action will only execute when this damage condition is met._
