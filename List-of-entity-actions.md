@@ -1,3 +1,7 @@
+* [[And Action]]
+* [[If Else Action]]
+* [[If Else List Action]]
+***
 * [[Damage]]
 * [[Heal]]
 * [[Exhaust (Action)]]
