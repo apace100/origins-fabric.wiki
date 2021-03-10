@@ -4,4 +4,4 @@ Type ID: `origins:category`
 
 **Fields:**
 
-`category`, string: _Which category the biome must be in to succeed the check. See [[List of biome categories]]._
+`category`, string: _Which category the biome must be in order to succeed the check. See [[List of biome categories]]._
