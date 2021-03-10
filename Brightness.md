@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the brightness at the player's eyes, which ranges from 0 to 1.
+[[Entity Condition]]. Checks the brightness at the player's eyes, which ranges from 0 to 1.
 
 Type ID: `origins:brightness`
 
