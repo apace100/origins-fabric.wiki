@@ -16,4 +16,6 @@ By default, a power JSON only has a few fields:
 
 `description`, string, optional: _When defined, this is the translation key (or literal text) that will be used as the description of the power, instead of the default generated one._
 
+`condition`, [[Entity Condition]], optional: _Most power types (except those where stated otherwise) support an entity condition which the player needs to fulfill in order for the power to be active._
+
 For all other fields which define more specific functionality of a power, you will have to look at the wiki page corresponding to the power type you want to use.
