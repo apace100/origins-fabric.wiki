@@ -1,10 +1,10 @@
-[[Player Condition]]. Checks whether the player is on a block that matches a specified block condition. Note that the player needs to be standing or walking on the block for this condition to be fulfilled.
+[[Entity Condition]]. Checks whether the player is standing on the ground, and optionally has a block that matches a specified block condition under them.
 
 Type ID: `origins:on_block`
 
 **Fields:**
 
-`block_condition`, [[Block Condition]]: _The block condition which is applied to the block right below the player's feet._
+`block_condition`, [[Block Condition]], optional: _If set, a block that satisfies this block condition needs to be right below the player's feet._
 
 **Example:**
 
