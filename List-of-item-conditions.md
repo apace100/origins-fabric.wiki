@@ -3,3 +3,4 @@
 * [[Armor Value]]
 * [[Harvest Level]]
 * [[Enchantment]]
+* [[Meat]]
