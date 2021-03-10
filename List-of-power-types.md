@@ -53,6 +53,7 @@
 * [[Modify XP Gain]]
 * [[Disable Regen]]
 * [[Action On Block Break]]
+* [[Action On Land]]
 * [[Prevent Entity Render]]
 * [[Entity Glow]]
 * [[Climbing]]
