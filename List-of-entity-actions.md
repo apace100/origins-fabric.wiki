@@ -1,6 +1,9 @@
 * [[And Action]]
 * [[If Else Action]]
 * [[If Else List Action]]
+* [[Chance Action]]
+* [[Choice Action]]
+* [[Delay Action]]
 ***
 * [[Damage]]
 * [[Heal]]
