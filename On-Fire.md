@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player is currently burning.
+[[Entity Condition]]. Checks whether the player is currently burning.
 
 Type ID: `origins:on_fire`
 
