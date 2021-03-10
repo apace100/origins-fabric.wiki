@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the player's food level (chicken legs / hunger meter / whatever you wanna call it). The food level is in the range of 0 to 20.
+[[Entity Condition]]. Checks the player's food level (chicken legs / hunger meter / whatever you wanna call it). The food level is in the range of 0 to 20.
 
 Type ID: `origins:food_level`
 
