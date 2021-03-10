@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player has a certain power (just theoretically, it doesn't need to be active at the moment of the check). Mostly used for [[Origin conditions in layers]].
+[[Entity Condition]]. Checks whether the player has a certain power (just theoretically, it doesn't need to be active at the moment of the check). Mostly used for [[Origin conditions in layers]].
 
 Type ID: `origins:power`
 
