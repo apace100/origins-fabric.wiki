@@ -8,4 +8,4 @@ Type ID: `origins:biome`
 
 `biomes`, array of strings, optional: _If set, these are the allowed biome IDs the player can be in for this condition to evaluate to true._
 
-`condition`, [[Biome Condition]], optional: _If set, this condition needs to be fulfilled by the biome in order for the condition to evaluate to true._
+`condition`, [[Biome Condition]], optional: _If set, this condition needs to be fulfilled (in addition to having the right ID, if provided) by the biome in order for the condition to evaluate to true._
