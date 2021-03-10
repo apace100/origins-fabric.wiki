@@ -38,3 +38,6 @@
 * [[In Tag (Entity Condition)]]
 * [[In Block Anywhere]]
 * [[Fall Distance]]
+* [[Command]]
+* [[Scoreboard]]
+* [[Predicate]]
