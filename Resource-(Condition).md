@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the value of a [[Resource (Power Type)]].
+[[Entity Condition]]. Checks the value of a [[Resource (Power Type)]] or a power with a cooldown (using the remaining ticks as the value).
 
 Type ID: `origins:resource`
 
