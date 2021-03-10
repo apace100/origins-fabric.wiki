@@ -38,7 +38,7 @@
 
 [[List of power types]]
 
-[[List of player conditions]]
+[[List of entity conditions]]
 
 [[List of block conditions]]
 
@@ -57,6 +57,8 @@
 [[List of vanilla damage source names]]
 
 [[List of resource bar files]]
+
+[[List of keybindings]]
 
 ***
 
@@ -83,3 +85,5 @@
 [[Positioned Item Stack]]
 
 [[Key]]
+
+[[Crafting Recipe]]
