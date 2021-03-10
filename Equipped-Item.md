@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player has an item equipped in a specific slot which matches a provided item condition.
+[[Entity Condition]]. Checks whether the player has an item equipped in a specific slot which matches a provided item condition.
 
 Type ID: `origins:equipped_item`
 
