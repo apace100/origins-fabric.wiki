@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the experience level of the player.
+[[Entity Condition]]. Checks the experience level of the player.
 
 Type ID: `origins:xp_levels`
 
