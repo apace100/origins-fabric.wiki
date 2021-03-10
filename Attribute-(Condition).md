@@ -1,4 +1,4 @@
-[[Player Condition]]. Applies a check towards a specific attribute value of the player. For a list of attributes available in vanilla, see [Minecraft Wiki: Attributes](https://minecraft.gamepedia.com/Attribute#Attributes).
+[[Entity Condition]]. Applies a check towards a specific attribute value of the player. For a list of attributes available in vanilla, see [Minecraft Wiki: Attributes](https://minecraft.gamepedia.com/Attribute#Attributes).
 
 Type ID: `origins:attribute`
 
