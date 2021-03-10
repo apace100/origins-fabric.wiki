@@ -4,4 +4,4 @@ Type ID: `origins:in_tag`
 
 **Fields:**
 
-`tag`, string: _ID of the entity tag the entity type needs to be in to pass the check._
+`tag`, string: _ID of the tag the entity type needs to be in to pass the check._
