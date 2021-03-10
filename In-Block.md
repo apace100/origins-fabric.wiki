@@ -1,10 +1,10 @@
-[[Entity Condition]]. Checks whether the player is in a block (at the player's feet) that matches a specified block condition.
+[[Entity Condition]]. Checks whether the player is in a block (at the player's lower body half) that matches a specified block condition.
 
 Type ID: `origins:in_block`
 
 **Fields:**
 
-`block_condition`, [[Block Condition]]: _The block condition which is applied to the block at the player's feet._
+`block_condition`, [[Block Condition]]: _The block condition which is applied to the block at the player's lower body half._
 
 **Example:**
 
