@@ -4,8 +4,8 @@ Type ID: `origins:biome`
 
 **Fields:**
 
-`biome`, string, optional: _ID of the biome the player needs to be in for this condition to evaluate to true, e.g. `minecraft:savannah`._
+`biome`, string, optional: _If set, this is the ID of the biome the player needs to be in for this condition to evaluate to true, e.g. `minecraft:savannah`._
 
-`biomes`, array of strings, optional: _Allowed biome IDs the player needs to be in for this condition to evaluate to true._
+`biomes`, array of strings, optional: _If set, these are the allowed biome IDs the player can be in for this condition to evaluate to true._
 
 `condition`, [[Biome Condition]], optional: _If set, this condition needs to be fulfilled by the biome in order for the condition to evaluate to true._
