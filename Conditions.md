@@ -2,7 +2,7 @@ Conditions are Origins' main way of defining more complex functionality of power
 
 They are grouped by the type of object they act on, such as players, blocks or items:
 
-* [[Player Condition]] ([[List of player conditions]])
+* [[Entity Condition]] ([[List of entity conditions]])
 * [[Block Condition]] ([[List of block conditions]])
 * [[Item Condition]] ([[List of item conditions]])
 * [[Damage Condition]] ([[List of damage conditions]])
