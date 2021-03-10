@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player has a certain origin (optionally in a certain layer). Mostly used for [[Origin conditions in layers]].
+[[Entity Condition]]. Checks whether the player has a certain origin (optionally in a certain layer). Mostly used for [[Origin conditions in layers]].
 
 Type ID: `origins:origin`
 
