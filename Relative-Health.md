@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the current health (relative value) of the player. Relative means it will check the percentage of the health, i.e. `currentHealth / maxHealth`.
+[[Entity Condition]]. Checks the current health (relative value) of the player. Relative means it will check the percentage of the health, i.e. `currentHealth / maxHealth`.
 
 Type ID: `origins:relative_health`
 
