@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks the current health (absolute value) of the player.
+[[Entity Condition]]. Checks the current health (absolute value) of the player.
 
 Type ID: `origins:health`
 
