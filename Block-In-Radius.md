@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player has a specified number of blocks blocks that match a specified block condition in a specified radius. The radius originates at the player's lower body block position.
+[[Entity Condition]]. Checks whether the player has a specified number of blocks blocks that match a specified block condition in a specified radius. The radius originates at the player's lower body block position.
 
 Type ID: `origins:block_in_radius`
 
