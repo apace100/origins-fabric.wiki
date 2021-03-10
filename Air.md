@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks how much breath / air / bubbles the player has at the moment.
+[[Entity Condition]]. Checks how much breath / air / bubbles the player has at the moment.
 
 Type ID: `origins:air`
 
