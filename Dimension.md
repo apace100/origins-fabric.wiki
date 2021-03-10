@@ -1,4 +1,4 @@
-[[Player Condition]]. Checks whether the player is in a specified dimension.
+[[Entity Condition]]. Checks whether the player is in a specified dimension.
 
 Type ID: `origins:dimension`
 
