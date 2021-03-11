@@ -6,7 +6,7 @@ Type ID: `origins:execute_command`
 
 `command`, string: _The command to execute (from the perspective of the entity!)._
 
-`permission_level`, int, default = 0: _The permission level to use for the command. 0 is a "survival player", anything higher emulates some form of operator. See [Minecraft Wiki (op-permission-level)](https://minecraft.gamepedia.com/Server.properties#op-permission-level) for details._
+`permission_level`, int, default = 4: _The permission level to use for the command. 0 is a "survival player", anything higher emulates some form of operator. See [Minecraft Wiki (op-permission-level)](https://minecraft.gamepedia.com/Server.properties#op-permission-level) for details._
 
 **Example:**
 ```json
