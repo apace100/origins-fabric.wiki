@@ -4,9 +4,13 @@ Type ID: `origins:action_over_time`
 
 **Fields:**
 
-`entity_action`, [[Entity Action]]: _The action to execute on the player._
+`entity_action`, [[Entity Action]], optional: _The action to execute on the player each interval._
 
 `interval`, int: _Interval of ticks between subsequent executions of the action._
+
+`rising_action`, [[Entity Action]], optional: _The action to execute on the first interval tick in which the condition became true._
+
+`falling_action`, [[Entity Action]], optional: _The action to execute on the first interval tick in which the condition became false._
 
 **Example:**
 
