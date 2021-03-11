@@ -10,7 +10,7 @@ Type ID: `origins:add_velocity`
 
 `z`, float, default = 0: _The amount of velocity to add on the z-axis._
 
-`space`, string, default = "world": _When set to `world`, the axes are global, mostly useful because "y" is always the up-down-axis. When set to `local`, the axes are rotated so that the z-axis is the player's look direction. Mostly useful because "z" can be used to launch the player forwards or backwards of the direction they are looking._
+`space`, string, default = "world": _The [[Space]] to perform the velocity addition in._
 
 **Example:**
 ```json
