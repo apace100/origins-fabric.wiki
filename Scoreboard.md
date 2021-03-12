@@ -1,0 +1,25 @@
+[[Entity Condition]]. Compares the value of a scoreboard objective on the entity to a specified value.
+
+Type ID: `origins:scoreboard`
+
+Note: If the entity does _not_ have the scoreboard objective, this condition would always return false (even if != is run). You can then use the != comparison in combination with the == comparison to test if the entity does not have this objective set (for example if a player has newly joined a world or had their objectives reset).
+
+**Fields:**
+
+`objective`, string: _The name of the scoreboard objective to retrieve the value from and compare._
+
+`comparison`, [[Comparison]]: _How to compare the objective's value to the specified value._
+
+`compare_to`, int: _Which value to compare the objective's value to._
+
+**Example:**
+
+```json
+"condition": {
+    "type": "origins:scoreboard",
+    "objective": "obj",
+    "comparison": ">",
+    "compare_to": 3
+}
+```
+This condition will activate whenever the entity has a value greater than 3 on the scoreboard objective "obj".
