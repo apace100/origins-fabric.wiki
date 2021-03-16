@@ -1,4 +1,4 @@
-[[Power Type]]. Modifies how much damage the player deals.
+[[Power Type]]. Modifies how much **melee** damage the player deals.
 
 Type ID: `origins:modify_damage_dealt`
 
