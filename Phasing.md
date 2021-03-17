@@ -12,4 +12,4 @@ Type ID: `origins:phasing`
 
 `view_distance`, float, default = 10.0: _How far the player can look through walls while phasing with the "blindness" `render_type`._
 
-`phase_down_condition`, [[Player Condition]], optional: _When specified, this condition needs to be fulfilled in order for blocks below the player to become phasable. Defaults to a condition which checks for sneaking._
+`phase_down_condition`, [[Entity Condition]], optional: _When specified, this condition needs to be fulfilled in order for blocks below the player to become phasable. Defaults to a condition which checks for sneaking._
