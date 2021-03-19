@@ -17,6 +17,9 @@ repositories {
 	maven {
 		url "https://maven.jamieswhiteshirt.com/libs-release/"
 	}
+	maven {
+		url "https://maven.shedaniel.me/"
+	}
 }
 ```
 Note: this block goes into the file directly (at the top level); do **not** add JitPack to the `publishing { repositories { ... } }` you see at the bottom of your `build.gradle`.
