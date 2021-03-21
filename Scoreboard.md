@@ -2,7 +2,9 @@
 
 Type ID: `origins:scoreboard`
 
-Note: If the entity does _not_ have the scoreboard objective, this condition would always return false (even if != is run). You can then use the != comparison in combination with the == comparison to test if the entity does not have this objective set (for example if a player has newly joined a world or had their objectives reset).
+Note 1: If the entity does _not_ have the scoreboard objective, this condition would always return false (even if != is run). You can then use the != comparison in combination with the == comparison to test if the entity does not have this objective set (for example if a player has newly joined a world or had their objectives reset).
+
+Note 2: due to the nature of scoreboards, this condition is only effective on the server-side. That means client-based powers, such as triggering active powers, climbing, or making entities glow, won't work with this.
 
 **Fields:**
 
