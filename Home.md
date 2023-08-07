@@ -1,4 +1,8 @@
+> # ⚠️ This wiki is outdated and no longer being maintained! [Click here for the updated version](https://origins.readthedocs.io/en/latest/) ⚠️ 
+<br>
+
 # Welcome to the Origins wiki!
+<br>
 
 This wiki will provide useful information about the Origins mod.
 
